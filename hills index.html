@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eastern Hills Hotels & Suites</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Eastern Hills</div>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Rooms</a>
+    <a href="#contact">Book</a>
+  </nav>
+
+  <div class="menu" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1>Luxury & Comfort in Aguleri</h1>
+  <p>Book premium rooms for business & relaxation</p>
+
+  <a href="#contact" class="btn">Book Now</a>
+
+  <a href="https://wa.me/2340000000000" class="btn whatsapp" target="_blank">
+    WhatsApp Booking
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>
+    Eastern Hills Hotels & Suites provides luxury accommodation for business men, travelers, and relaxation seekers in Aguleri.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section dark">
+  <h2>Our Rooms</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Standard Room</h3>
+      <p>Affordable comfort for short stays.</p>
+    </div>
+
+    <div class="card">
+      <h3>Deluxe Room</h3>
+      <p>More space, more comfort, premium experience.</p>
+    </div>
+
+    <div class="card">
+      <h3>VIP Suite</h3>
+      <p>Luxury suite for executives and business men.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="contact" class="section">
+  <h2>Book a Room</h2>
+
+  <form id="bookingForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="room" placeholder="Room Type (Standard/Deluxe/VIP)" required>
+    <input type="date" id="date" required>
+    <textarea id="message" placeholder="Extra request"></textarea>
+
+    <button type="submit">Submit Booking</button>
+  </form>
+</section>
+
+<footer>
+  <p>📍 Aguleri, Anambra State</p>
+  <p>📞 +234 000 000 0000</p>
+  <p>© 2026 Eastern Hills Hotels & Suites</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
